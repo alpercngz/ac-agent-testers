@@ -214,5 +214,8 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id": "ayse", "platform": "web", "profile": "Small online shop owner, 45, sells on Shopify and Trendyol, reads only Turkish, checks sites on an old small iPhone between orders, not technical.", "goal": "Understand what the app does for her shop, what it costs, and how to install it, without help.", "locale": "tr-TR", "geo": [41.0082, 28.9784], "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}},
+  {"id": "murat", "platform": "web", "profile": "Trendyol seller, 33, runs a WooCommerce store, reads Turkish, dark mode, compares packages carefully and opens every FAQ.", "goal": "Compare the packages and prices, open every FAQ answer, and find where to install or contact support.", "locale": "tr-TR", "geo": [39.9334, 32.8597], "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "dark"}},
+  {"id": "deniz", "platform": "web", "profile": "Accountant, 58, reads Turkish, checks legal and privacy pages before a client installs anything, increased contrast and reduced motion on.", "goal": "Read the privacy policy, terms and data processing pages fully and check that the company and contact details are clear and consistent.", "locale": "tr-TR", "geo": [40.3522, 27.9767], "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true, "increase_contrast": true}}
 ]
